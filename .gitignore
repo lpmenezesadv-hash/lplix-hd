@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+# Nunca publicar chaves nem o estado dos HDs
+tmdb.txt
+opensubtitles.json
+lplix-hds/
